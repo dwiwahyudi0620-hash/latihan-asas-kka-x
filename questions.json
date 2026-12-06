@@ -1,0 +1,3646 @@
+[
+  {
+    "id": "KKA-001",
+    "topik": "Berpikir Komputasional",
+    "materi": "Pengertian Berpikir Komputasional",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Seorang siswa memecahkan soal matematika dengan cara menguraikan soal, mencari pola, lalu menyusun langkah penyelesaian secara runtut. Cara berpikir seperti itu disebut ...",
+    "options": [
+      {
+        "text": "Berpikir komputasional",
+        "correct": true
+      },
+      {
+        "text": "Menghafal rumus",
+        "correct": false
+      },
+      {
+        "text": "Menebak jawaban",
+        "correct": false
+      },
+      {
+        "text": "Menyalin langkah teman",
+        "correct": false
+      },
+      {
+        "text": "Berhitung cepat",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Berpikir komputasional adalah cara memecahkan masalah secara sistematis dengan konsep-konsep informatika."
+  },
+  {
+    "id": "KKA-002",
+    "topik": "Berpikir Komputasional",
+    "materi": "Dekomposisi",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Pak guru meminta kelompokmu menyiapkan pentas seni. Kalian membaginya menjadi tugas-tugas kecil: memilih lagu, menyiapkan kostum, dan latihan. Cara membagi pekerjaan besar seperti itu disebut ...",
+    "options": [
+      {
+        "text": "Algoritma",
+        "correct": false
+      },
+      {
+        "text": "Dekomposisi",
+        "correct": true
+      },
+      {
+        "text": "Iterasi",
+        "correct": false
+      },
+      {
+        "text": "Debugging",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Dekomposisi berarti memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah diselesaikan."
+  },
+  {
+    "id": "KKA-003",
+    "topik": "Berpikir Komputasional",
+    "materi": "Abstraksi",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Saat membuat denah sekolah untuk brosur, Dina hanya menggambar gedung, lapangan, dan gerbang, tanpa menggambar setiap kursi di kelas. Sikap Dina itu menunjukkan ...",
+    "options": [
+      {
+        "text": "Iterasi",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi",
+        "correct": true
+      },
+      {
+        "text": "Dekomposisi",
+        "correct": false
+      },
+      {
+        "text": "Algoritma",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Abstraksi berarti berfokus pada hal yang pokok dan mengabaikan detail yang tidak penting."
+  },
+  {
+    "id": "KKA-004",
+    "topik": "Berpikir Komputasional",
+    "materi": "Pengenalan Pola",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Setiap hari Jumat, kantin sekolah selalu menyediakan menu soto. Budi menyadari keteraturan itu dan memanfaatkannya untuk merencanakan bekalnya. Kemampuan melihat keteraturan yang berulang itu disebut ...",
+    "options": [
+      {
+        "text": "Abstraksi",
+        "correct": false
+      },
+      {
+        "text": "Dekomposisi",
+        "correct": false
+      },
+      {
+        "text": "Algoritma",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola",
+        "correct": true
+      },
+      {
+        "text": "Debugging",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pengenalan pola adalah menemukan kesamaan atau pola pada beberapa masalah atau kejadian."
+  },
+  {
+    "id": "KKA-005",
+    "topik": "Berpikir Komputasional",
+    "materi": "Algoritma",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Resep membuat kue ditulis sebagai langkah-langkah berurutan: siapkan bahan, campur adonan, panggang, lalu sajikan. Kumpulan langkah berurutan untuk menyelesaikan suatu tugas itu disebut ...",
+    "options": [
+      {
+        "text": "Flowchart",
+        "correct": false
+      },
+      {
+        "text": "Program",
+        "correct": false
+      },
+      {
+        "text": "Variabel",
+        "correct": false
+      },
+      {
+        "text": "Pseudocode",
+        "correct": false
+      },
+      {
+        "text": "Algoritma",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Algoritma adalah langkah-langkah berurutan yang disusun untuk menyelesaikan suatu masalah."
+  },
+  {
+    "id": "KKA-006",
+    "topik": "Berpikir Komputasional",
+    "materi": "Dekomposisi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Tania harus membuat video profil sekolah. Langkah awal yang paling bijak menurut cara berpikir komputasional adalah ...",
+    "options": [
+      {
+        "text": "Memecah pekerjaan menjadi menyusun naskah, merekam, lalu menyunting",
+        "correct": true
+      },
+      {
+        "text": "Mengunggah video teman dan mengganti namanya",
+        "correct": false
+      },
+      {
+        "text": "Menunda sampai sehari sebelum tenggat",
+        "correct": false
+      },
+      {
+        "text": "Membeli kamera baru",
+        "correct": false
+      },
+      {
+        "text": "Merekam semua adegan sekaligus tanpa naskah",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dekomposisi dilakukan di awal: tugas besar dipecah menjadi bagian-bagian kecil sebelum dikerjakan."
+  },
+  {
+    "id": "KKA-007",
+    "topik": "Berpikir Komputasional",
+    "materi": "Dekomposisi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Mengapa memecah masalah besar menjadi bagian-bagian kecil membantu kita menyelesaikannya?",
+    "options": [
+      {
+        "text": "Karena masalahnya hilang begitu saja",
+        "correct": false
+      },
+      {
+        "text": "Karena setiap bagian menjadi lebih sederhana dan bisa dikerjakan satu per satu",
+        "correct": true
+      },
+      {
+        "text": "Karena komputer menjadi lebih cepat",
+        "correct": false
+      },
+      {
+        "text": "Karena kita tidak perlu membuat rencana",
+        "correct": false
+      },
+      {
+        "text": "Karena semua bagian selesai dengan sendirinya",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bagian yang kecil lebih mudah dipahami, dikerjakan, dan diperiksa kesalahannya."
+  },
+  {
+    "id": "KKA-008",
+    "topik": "Berpikir Komputasional",
+    "materi": "Pengenalan Pola",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Aldi memperhatikan bahwa setiap kali hujan deras, jalan depan sekolah selalu tergenang. Ia lalu menyiapkan sepatu bot setiap musim hujan. Contoh itu menunjukkan ...",
+    "options": [
+      {
+        "text": "Dekomposisi",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola",
+        "correct": true
+      },
+      {
+        "text": "Debugging",
+        "correct": false
+      },
+      {
+        "text": "Iterasi",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Aldi menemukan pola dari kejadian yang berulang, lalu memakainya untuk bersiap-siap."
+  },
+  {
+    "id": "KKA-009",
+    "topik": "Berpikir Komputasional",
+    "materi": "Abstraksi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Saat menjelaskan cara kerja pompa air kepada adiknya, Sari hanya menceritakan air masuk, dipompa, lalu keluar dari keran, tanpa membahas tiap baut di dalamnya. Cara Sari menyederhanakan penjelasan itu disebut ...",
+    "options": [
+      {
+        "text": "Iterasi",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola",
+        "correct": false
+      },
+      {
+        "text": "Algoritma",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi",
+        "correct": true
+      },
+      {
+        "text": "Dekomposisi",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sari hanya menampilkan hal yang pokok dan mengabaikan detail yang tidak penting: itulah abstraksi."
+  },
+  {
+    "id": "KKA-010",
+    "topik": "Berpikir Komputasional",
+    "materi": "Empat Pilar BK",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Untuk menyelesaikan soal cerita, Rudi mula-mula membagi soal menjadi bagian kecil, lalu mencari kesamaan dengan soal yang pernah ia kerjakan, kemudian mengabaikan informasi yang tidak perlu, dan terakhir menyusun langkah penyelesaian. Urutan yang Rudi lakukan adalah ...",
+    "options": [
+      {
+        "text": "Abstraksi → algoritma → pengenalan pola → dekomposisi",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola → dekomposisi → algoritma → abstraksi",
+        "correct": false
+      },
+      {
+        "text": "Algoritma → dekomposisi → pengenalan pola → abstraksi",
+        "correct": false
+      },
+      {
+        "text": "Algoritma → abstraksi → dekomposisi → pengenalan pola",
+        "correct": false
+      },
+      {
+        "text": "Dekomposisi → pengenalan pola → abstraksi → algoritma",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Urutan empat pilar berpikir komputasional adalah dekomposisi, pengenalan pola, abstraksi, lalu algoritma."
+  },
+  {
+    "id": "KKA-011",
+    "topik": "Berpikir Komputasional",
+    "materi": "Manfaat Berpikir Komputasional",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Apa manfaat paling utama dari belajar berpikir komputasional bagi kehidupan sehari-hari?",
+    "options": [
+      {
+        "text": "Melatih kita berpikir runtut dan sistematis saat menghadapi masalah",
+        "correct": true
+      },
+      {
+        "text": "Membuat komputer bekerja tanpa perintah",
+        "correct": false
+      },
+      {
+        "text": "Menghapus semua kesalahan dalam tugas",
+        "correct": false
+      },
+      {
+        "text": "Menghafal semua rumus matematika",
+        "correct": false
+      },
+      {
+        "text": "Membuat kita bisa mengetik lebih cepat",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Berpikir komputasional melatih berpikir logis dan sistematis dalam memecahkan masalah."
+  },
+  {
+    "id": "KKA-012",
+    "topik": "Berpikir Komputasional",
+    "materi": "AI dalam Berpikir Komputasional",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sebuah aplikasi belajar dapat menebak mata pelajaran yang kamu sukai dari riwayat latihanmu. Kemampuan AI seperti itu membantu berpikir komputasional karena AI mampu ...",
+    "options": [
+      {
+        "text": "Menggantikan seluruh pemikiran manusia",
+        "correct": false
+      },
+      {
+        "text": "Menemukan pola dari banyak data",
+        "correct": true
+      },
+      {
+        "text": "Selalu memberi jawaban yang benar",
+        "correct": false
+      },
+      {
+        "text": "Menghafal semua data tanpa memahami",
+        "correct": false
+      },
+      {
+        "text": "Bekerja tanpa data sama sekali",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "AI mengenali pola dari banyak data, dan pola itulah bahan penting dalam berpikir komputasional."
+  },
+  {
+    "id": "KKA-013",
+    "topik": "Berpikir Komputasional",
+    "materi": "Flowchart Perjalanan",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Dalam diagram alir perjalanan pulang ke rumah, pertanyaan 'Apakah jalan sedang macet?' digambarkan dengan lambang ...",
+    "options": [
+      {
+        "text": "Oval",
+        "correct": false
+      },
+      {
+        "text": "Lingkaran",
+        "correct": false
+      },
+      {
+        "text": "Belah ketupat",
+        "correct": true
+      },
+      {
+        "text": "Persegi panjang",
+        "correct": false
+      },
+      {
+        "text": "Jajar genjang",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pertanyaan dengan dua kemungkinan jawaban (ya/tidak) digambarkan dengan belah ketupat, lambang keputusan."
+  },
+  {
+    "id": "KKA-014",
+    "topik": "Berpikir Komputasional",
+    "materi": "Flowchart Perjalanan",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Pada diagram alir perjalanan pulang, kegiatan 'Meninggalkan gerbang sekolah' termasuk langkah kerja, jadi digambarkan dengan lambang ...",
+    "options": [
+      {
+        "text": "Belah ketupat",
+        "correct": false
+      },
+      {
+        "text": "Jajar genjang",
+        "correct": false
+      },
+      {
+        "text": "Oval",
+        "correct": false
+      },
+      {
+        "text": "Persegi panjang",
+        "correct": true
+      },
+      {
+        "text": "Anak panah",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Langkah atau proses dalam diagram alir digambarkan dengan persegi panjang."
+  },
+  {
+    "id": "KKA-016",
+    "topik": "Berpikir Komputasional",
+    "materi": "Empat Pilar BK",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Kelompokmu menangani masalah 'sampah menumpuk di kantin' dengan langkah: (1) mencatat jenis sampah, (2) melihat sampah apa yang paling banyak, (3) mengabaikan sampah yang jumlahnya sangat sedikit, (4) menyusun jadwal piket kebersihan. Langkah (2) dan (3) berturut-turut adalah ...",
+    "options": [
+      {
+        "text": "Dekomposisi dan algoritma",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi dan dekomposisi",
+        "correct": false
+      },
+      {
+        "text": "Algoritma dan pengenalan pola",
+        "correct": false
+      },
+      {
+        "text": "Algoritma dan abstraksi",
+        "correct": false
+      },
+      {
+        "text": "Pengenalan pola dan abstraksi",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Langkah (2) mencari pola dari data sampah, sedangkan langkah (3) mengabaikan data yang tidak relevan: itulah abstraksi."
+  },
+  {
+    "id": "KKA-017",
+    "topik": "Berpikir Komputasional",
+    "materi": "Miskonsepsi BK",
+    "bentuk": "BS",
+    "level": "Sukar",
+    "stem": "Berpikir komputasional hanya bermanfaat untuk pelajaran Informatika saja.",
+    "options": [
+      {
+        "text": "Benar",
+        "correct": false
+      },
+      {
+        "text": "Salah",
+        "correct": true
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "Berpikir komputasional dapat dipakai dalam kehidupan sehari-hari, misalnya menyusun jadwal atau merencanakan kegiatan."
+  },
+  {
+    "id": "KKA-018",
+    "topik": "Berpikir Komputasional",
+    "materi": "Dekomposisi",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Memecah resep masakan yang panjang menjadi langkah-langkah kecil seperti menyiapkan bahan, memasak, dan menyajikan adalah contoh dekomposisi.",
+    "options": [
+      {
+        "text": "Salah",
+        "correct": false
+      },
+      {
+        "text": "Benar",
+        "correct": true
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "Dekomposisi berarti memecah masalah besar menjadi bagian-bagian yang lebih kecil."
+  },
+  {
+    "id": "KKA-019",
+    "topik": "Berpikir Komputasional",
+    "materi": "Empat Pilar BK",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Dari daftar pernyataan di bawah ini, pilihlah semua pernyataan yang tepat mengenai cara berpikir komputasional.",
+    "options": [
+      {
+        "text": "Dekomposisi adalah memecah masalah besar menjadi bagian-bagian kecil",
+        "correct": true
+      },
+      {
+        "text": "Pengenalan pola berarti mengingat semua jawaban soal yang pernah ada",
+        "correct": false
+      },
+      {
+        "text": "Abstraksi berarti memperhatikan hal pokok dan mengabaikan detail yang tidak perlu",
+        "correct": true
+      },
+      {
+        "text": "Algoritma adalah urutan langkah yang tersusun untuk menyelesaikan masalah",
+        "correct": true
+      },
+      {
+        "text": "Berpikir komputasional hanya bisa dipakai saat memakai komputer",
+        "correct": false
+      }
+    ],
+    "answer": "A,C,D",
+    "explanation": "Dekomposisi, abstraksi, dan algoritma dirumuskan seperti pada opsi A, C, dan D; pengenalan pola bukan menghafal jawaban, dan berpikir komputasional bisa dipakai tanpa komputer."
+  },
+  {
+    "id": "KKA-020",
+    "topik": "Berpikir Komputasional",
+    "materi": "Empat Pilar BK",
+    "bentuk": "MATCH",
+    "level": "Sukar",
+    "stem": "Cocokkan nama pilar pada kolom kiri dengan arti yang paling pas pada kolom kanan.",
+    "options": [],
+    "answer": "Dekomposisi → Memecah persoalan besar menjadi bagian kecil; Pengenalan Pola → Menemukan hal yang sama pada beberapa persoalan; Abstraksi → Hanya memperhatikan hal yang penting; Algoritma → Menyusun urutan langkah penyelesaian",
+    "explanation": "Setiap pilar dipasangkan dengan pengertiannya: dekomposisi memecah, abstraksi menyederhanakan, pengenalan pola mencari kesamaan, dan algoritma menyusun langkah.",
+    "pairs": [
+      [
+        "Dekomposisi",
+        "Memecah persoalan besar menjadi bagian kecil"
+      ],
+      [
+        "Pengenalan Pola",
+        "Menemukan hal yang sama pada beberapa persoalan"
+      ],
+      [
+        "Abstraksi",
+        "Hanya memperhatikan hal yang penting"
+      ],
+      [
+        "Algoritma",
+        "Menyusun urutan langkah penyelesaian"
+      ]
+    ]
+  },
+  {
+    "id": "KKA-021",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Lambang lonjong pada diagram alir dipakai untuk menandai ...",
+    "options": [
+      {
+        "text": "Awal dan akhir",
+        "correct": true
+      },
+      {
+        "text": "Masukkan dan keluaran",
+        "correct": false
+      },
+      {
+        "text": "Proses hitung",
+        "correct": false
+      },
+      {
+        "text": "Pilihan atau keputusan",
+        "correct": false
+      },
+      {
+        "text": "Pengulangan",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Lambang oval (lonjong) dipakai untuk menandai mulai dan selesai."
+  },
+  {
+    "id": "KKA-022",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Untuk menunjukkan data masuk atau hasil keluar pada diagram alir, dipakai lambang ...",
+    "options": [
+      {
+        "text": "Lingkaran",
+        "correct": false
+      },
+      {
+        "text": "Jajar genjang",
+        "correct": true
+      },
+      {
+        "text": "Persegi panjang",
+        "correct": false
+      },
+      {
+        "text": "Belah ketupat",
+        "correct": false
+      },
+      {
+        "text": "Oval",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Lambang jajar genjang dipakai untuk input dan output."
+  },
+  {
+    "id": "KKA-023",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Langkah perhitungan dalam diagram alir digambarkan dengan lambang ...",
+    "options": [
+      {
+        "text": "Oval",
+        "correct": false
+      },
+      {
+        "text": "Belah ketupat",
+        "correct": false
+      },
+      {
+        "text": "Persegi panjang",
+        "correct": true
+      },
+      {
+        "text": "Jajar genjang",
+        "correct": false
+      },
+      {
+        "text": "Anak panah",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Langkah perhitungan atau proses digambarkan dengan persegi panjang."
+  },
+  {
+    "id": "KKA-024",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Saat diagram alir sampai pada sebuah pilihan atau percabangan, lambang yang dipakai adalah ...",
+    "options": [
+      {
+        "text": "Oval",
+        "correct": false
+      },
+      {
+        "text": "Jajar genjang",
+        "correct": false
+      },
+      {
+        "text": "Lingkaran",
+        "correct": false
+      },
+      {
+        "text": "Belah ketupat",
+        "correct": true
+      },
+      {
+        "text": "Persegi panjang",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pilihan atau percabangan digambarkan dengan belah ketupat."
+  },
+  {
+    "id": "KKA-025",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Tabel IPO",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Dalam tabel IPO, tiga huruf I, P, dan O berturut-turut merupakan singkatan dari ...",
+    "options": [
+      {
+        "text": "In – Process – Out",
+        "correct": false
+      },
+      {
+        "text": "Input – Print – Output",
+        "correct": false
+      },
+      {
+        "text": "Input – Pseudocode – Output",
+        "correct": false
+      },
+      {
+        "text": "Input – Program – Output",
+        "correct": false
+      },
+      {
+        "text": "Input – Process – Output",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "IPO adalah singkatan dari Input – Process – Output."
+  },
+  {
+    "id": "KKA-026",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Dalam diagram alir, garis berpanah berfungsi untuk menunjukkan ...",
+    "options": [
+      {
+        "text": "Arah urutan langkah-langkah",
+        "correct": true
+      },
+      {
+        "text": "Pilihan yang diambil",
+        "correct": false
+      },
+      {
+        "text": "Berakhirnya program",
+        "correct": false
+      },
+      {
+        "text": "Jenis data yang dipakai",
+        "correct": false
+      },
+      {
+        "text": "Data yang dimasukkan",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Anak panah menunjukkan arah aliran langkah-langkah dalam diagram alir."
+  },
+  {
+    "id": "KKA-027",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Tabel IPO",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Untuk menghitung rata-rata empat bilangan, langkahnya: (1) memasukkan empat bilangan, (2) menjumlahkan keempatnya, (3) membagi jumlah dengan 4, (4) menampilkan rata-rata. Pada tabel IPO, yang termasuk PROSES adalah ...",
+    "options": [
+      {
+        "text": "Langkah (1)",
+        "correct": false
+      },
+      {
+        "text": "Langkah (2) dan (3)",
+        "correct": true
+      },
+      {
+        "text": "Langkah (4)",
+        "correct": false
+      },
+      {
+        "text": "Langkah (1) dan (4)",
+        "correct": false
+      },
+      {
+        "text": "Langkah (3) saja",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Menjumlahkan dan membagi adalah proses; memasukkan adalah input dan menampilkan adalah output."
+  },
+  {
+    "id": "KKA-028",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Bentuk Algoritma",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Langkah penyelesaian soal yang diceritakan dengan bahasa percakapan sehari-hari termasuk bentuk ...",
+    "options": [
+      {
+        "text": "Tabel IPO",
+        "correct": false
+      },
+      {
+        "text": "Pseudocode",
+        "correct": false
+      },
+      {
+        "text": "Narasi",
+        "correct": true
+      },
+      {
+        "text": "Flowchart",
+        "correct": false
+      },
+      {
+        "text": "Program",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Narasi adalah algoritma yang ditulis dengan kalimat sehari-hari."
+  },
+  {
+    "id": "KKA-029",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Bentuk Algoritma",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Algoritma yang ditulis menyerupai kode program dengan kata-kata seperti IF dan THEN disebut ...",
+    "options": [
+      {
+        "text": "Tabel IPO",
+        "correct": false
+      },
+      {
+        "text": "Program",
+        "correct": false
+      },
+      {
+        "text": "Narasi",
+        "correct": false
+      },
+      {
+        "text": "Pseudocode",
+        "correct": true
+      },
+      {
+        "text": "Flowchart",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pseudocode memakai kata kunci yang mirip kode program, misalnya IF dan THEN."
+  },
+  {
+    "id": "KKA-030",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Membaca Flowchart",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sebuah diagram alir memeriksa umur: setelah [Masukkan umur], ada belah ketupat [umur >= 17?]. Jika jawabannya 'Tidak', langkah berikutnya yang tepat adalah ...",
+    "options": [
+      {
+        "text": "Langsung ke Selesai tanpa menampilkan apa pun",
+        "correct": false
+      },
+      {
+        "text": "Kembali ke 'Masukkan umur'",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan 'Boleh'",
+        "correct": false
+      },
+      {
+        "text": "Kembali ke 'Mulai'",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan 'Belum boleh', lalu ke Selesai",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Cabang 'Tidak' harus menampilkan hasil yang sesuai, yaitu 'Belum boleh', lalu menuju Selesai."
+  },
+  {
+    "id": "KKA-031",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Logika Sequence",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Dalam diagram alir, ciri logika Sequence adalah ...",
+    "options": [
+      {
+        "text": "Langkah-langkah dikerjakan satu demi satu secara berurutan",
+        "correct": true
+      },
+      {
+        "text": "Adanya lambang belah ketupat",
+        "correct": false
+      },
+      {
+        "text": "Adanya panah yang kembali ke atas",
+        "correct": false
+      },
+      {
+        "text": "Adanya dua cabang pilihan",
+        "correct": false
+      },
+      {
+        "text": "Adanya lambang oval di awal dan akhir",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Sequence berarti langkah-langkah dikerjakan berurutan dari atas ke bawah."
+  },
+  {
+    "id": "KKA-032",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Logika Looping",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Jika garis alir pada diagram mengarah naik kembali ke kotak yang sudah dilewati, hal itu menunjukkan ...",
+    "options": [
+      {
+        "text": "Sequence",
+        "correct": false
+      },
+      {
+        "text": "Looping atau perulangan",
+        "correct": true
+      },
+      {
+        "text": "Selesai",
+        "correct": false
+      },
+      {
+        "text": "Input",
+        "correct": false
+      },
+      {
+        "text": "Selection",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Panah yang kembali ke langkah sebelumnya menandakan adanya perulangan (looping)."
+  },
+  {
+    "id": "KKA-033",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Masalah ke Program",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sinta mendapat tugas membuat program kasir sederhana. Langkah kerja yang runtut untuk tugas itu adalah ...",
+    "options": [
+      {
+        "text": "Algoritma → program → masalah",
+        "correct": false
+      },
+      {
+        "text": "Masalah → program → flowchart → algoritma",
+        "correct": false
+      },
+      {
+        "text": "Masalah → algoritma → flowchart → program",
+        "correct": true
+      },
+      {
+        "text": "Program → flowchart → algoritma",
+        "correct": false
+      },
+      {
+        "text": "Flowchart → masalah → program",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Masalah diubah menjadi algoritma, digambar sebagai flowchart, lalu ditulis menjadi program."
+  },
+  {
+    "id": "KKA-034",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Pseudocode",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Pseudocode yang tepat untuk 'Jika umur >= 17 maka tampilkan Dewasa, jika tidak tampilkan Anak-anak' adalah ...",
+    "options": [
+      {
+        "text": "WHILE umur >= 17 THEN tampil \"Dewasa\"",
+        "correct": false
+      },
+      {
+        "text": "PRINT umur >= 17",
+        "correct": false
+      },
+      {
+        "text": "IF umur >= 17 THEN tampil \"Anak-anak\" ELSE tampil \"Dewasa\"",
+        "correct": false
+      },
+      {
+        "text": "IF umur >= 17 THEN tampil \"Dewasa\" ELSE tampil \"Anak-anak\"",
+        "correct": true
+      },
+      {
+        "text": "IF umur = 17 THEN tampil \"Dewasa\"",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pseudocode memakai IF – THEN – ELSE dengan kondisi dan hasil yang sesuai."
+  },
+  {
+    "id": "KKA-035",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Menelusuri Algoritma",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Sebuah program meminta satu bilangan, lalu memeriksa apakah bilangan itu habis dibagi 3. Bila ya, program menampilkan 'Kelipatan 3'; bila tidak, menampilkan 'Bukan kelipatan 3'. Jika pengguna memasukkan 10, apa yang ditampilkan?",
+    "options": [
+      {
+        "text": "Tidak ada output",
+        "correct": false
+      },
+      {
+        "text": "Error",
+        "correct": false
+      },
+      {
+        "text": "Kelipatan 3 dan Bukan kelipatan 3",
+        "correct": false
+      },
+      {
+        "text": "Kelipatan 3",
+        "correct": false
+      },
+      {
+        "text": "Bukan kelipatan 3",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "10 tidak habis dibagi 3 (10 % 3 = 1), jadi yang tampil adalah 'Bukan kelipatan 3'."
+  },
+  {
+    "id": "KKA-036",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Tabel IPO",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Rudi membuat tabel IPO untuk luas persegi panjang dengan panjang 8 dan lebar 5. Hasil akhirnya tertulis 13, padahal seharusnya 40. Di bagian Proses, kesalahan Rudi adalah ...",
+    "options": [
+      {
+        "text": "Menjumlahkan panjang dan lebar, bukan mengalikannya",
+        "correct": true
+      },
+      {
+        "text": "Menggunakan rumus keliling",
+        "correct": false
+      },
+      {
+        "text": "Salah menulis nilai lebar",
+        "correct": false
+      },
+      {
+        "text": "Tidak ada kesalahan, 13 sudah benar",
+        "correct": false
+      },
+      {
+        "text": "Menggunakan rumus luas segitiga",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "8 + 5 = 13; luas persegi panjang seharusnya 8 × 5 = 40."
+  },
+  {
+    "id": "KKA-037",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Flowchart",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Menggambar diagram alir harus menunggu sampai semua kode program selesai diketik.",
+    "options": [
+      {
+        "text": "Benar",
+        "correct": false
+      },
+      {
+        "text": "Salah",
+        "correct": true
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "Flowchart justru dibuat sebelum menulis program, sebagai rancangan langkah-langkahnya."
+  },
+  {
+    "id": "KKA-038",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Tabel IPO",
+    "bentuk": "BS",
+    "level": "Sukar",
+    "stem": "Tabel IPO berguna untuk memastikan masukan, langkah pengolahan, dan keluaran suatu persoalan sudah lengkap sebelum program ditulis.",
+    "options": [
+      {
+        "text": "Salah",
+        "correct": false
+      },
+      {
+        "text": "Benar",
+        "correct": true
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "IPO (Input–Process–Output) merinci apa yang masuk, diolah, dan dihasilkan, sehingga kelengkapan rancangan bisa diperiksa."
+  },
+  {
+    "id": "KKA-039",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Pernyataan mana saja yang benar tentang diagram alir? Pilih semua yang tepat.",
+    "options": [
+      {
+        "text": "Lambang belah ketupat dipakai untuk keputusan atau percabangan",
+        "correct": true
+      },
+      {
+        "text": "Lambang jajar genjang dipakai untuk memasukkan atau menampilkan data",
+        "correct": true
+      },
+      {
+        "text": "Lambang oval dipakai untuk proses perhitungan",
+        "correct": false
+      },
+      {
+        "text": "Garis berpanah menunjukkan arah aliran langkah-langkah",
+        "correct": true
+      },
+      {
+        "text": "Lambang persegi panjang dipakai untuk keputusan",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "Belah ketupat = keputusan, jajar genjang = input/output, dan anak panah = arah aliran; oval untuk mulai/selesai dan persegi panjang untuk proses."
+  },
+  {
+    "id": "KKA-040",
+    "topik": "Algoritma & Flowchart",
+    "materi": "Simbol Flowchart",
+    "bentuk": "MATCH",
+    "level": "Sukar",
+    "stem": "Cocokkan setiap lambang diagram alir dengan kegunaannya yang paling pas.",
+    "options": [],
+    "answer": "Oval → Mulai dan selesai; Belah ketupat → Keputusan atau percabangan; Jajar genjang → Input atau output; Persegi panjang → Proses atau perhitungan",
+    "explanation": "Oval menandai mulai dan selesai, belah ketupat untuk keputusan, jajar genjang untuk input/output, dan persegi panjang untuk proses.",
+    "pairs": [
+      [
+        "Oval",
+        "Mulai dan selesai"
+      ],
+      [
+        "Belah ketupat",
+        "Keputusan atau percabangan"
+      ],
+      [
+        "Jajar genjang",
+        "Input atau output"
+      ],
+      [
+        "Persegi panjang",
+        "Proses atau perhitungan"
+      ]
+    ]
+  },
+  {
+    "id": "KKA-041",
+    "topik": "Python Dasar",
+    "materi": "Fungsi print()",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Perintah print() dalam Python dipakai untuk ...",
+    "options": [
+      {
+        "text": "Meminta masukan dari pengguna",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan informasi ke layar",
+        "correct": true
+      },
+      {
+        "text": "Menyimpan data",
+        "correct": false
+      },
+      {
+        "text": "Menghitung hasil",
+        "correct": false
+      },
+      {
+        "text": "Menghapus data dari memori",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Fungsi print() dipakai untuk menampilkan informasi ke layar."
+  },
+  {
+    "id": "KKA-042",
+    "topik": "Python Dasar",
+    "materi": "Penulisan Teks",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Agar Python mengenalinya sebagai teks, kata Budi harus ditulis bagaimana?",
+    "options": [
+      {
+        "text": "Di antara tanda kurung biasa",
+        "correct": false
+      },
+      {
+        "text": "Di antara tanda kurung siku",
+        "correct": false
+      },
+      {
+        "text": "Di antara tanda kutip",
+        "correct": true
+      },
+      {
+        "text": "Di antara tanda kurung kurawal",
+        "correct": false
+      },
+      {
+        "text": "Diawali tanda pagar",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks (string) dalam Python ditulis di antara tanda kutip, misalnya \"Budi\"."
+  },
+  {
+    "id": "KKA-043",
+    "topik": "Python Dasar",
+    "materi": "Komentar",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Tanda yang dipakai untuk menulis komentar dalam program Python adalah ...",
+    "options": [
+      {
+        "text": "--",
+        "correct": false
+      },
+      {
+        "text": "%%",
+        "correct": false
+      },
+      {
+        "text": "//",
+        "correct": false
+      },
+      {
+        "text": "#",
+        "correct": true
+      },
+      {
+        "text": "/*",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Komentar dalam Python diawali tanda #."
+  },
+  {
+    "id": "KKA-044",
+    "topik": "Python Dasar",
+    "materi": "Fungsi input()",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Nilai yang dihasilkan fungsi input() selalu bertipe data ...",
+    "options": [
+      {
+        "text": "float",
+        "correct": false
+      },
+      {
+        "text": "bool",
+        "correct": false
+      },
+      {
+        "text": "list",
+        "correct": false
+      },
+      {
+        "text": "int",
+        "correct": false
+      },
+      {
+        "text": "str",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Fungsi input() selalu menghasilkan teks (str), apa pun yang diketik pengguna."
+  },
+  {
+    "id": "KKA-045",
+    "topik": "Python Dasar",
+    "materi": "Variabel",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Kegunaan variabel dalam program adalah untuk ...",
+    "options": [
+      {
+        "text": "Menyimpan data",
+        "correct": true
+      },
+      {
+        "text": "Mengulang perintah",
+        "correct": false
+      },
+      {
+        "text": "Membuat keputusan",
+        "correct": false
+      },
+      {
+        "text": "Menghapus program",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan teks",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Variabel dipakai untuk menyimpan data agar bisa dipakai lagi."
+  },
+  {
+    "id": "KKA-046",
+    "topik": "Python Dasar",
+    "materi": "Penamaan Variabel",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Pilih nama yang sah untuk sebuah variabel Python dari daftar berikut.",
+    "options": [
+      {
+        "text": "nama siswa",
+        "correct": false
+      },
+      {
+        "text": "skor_akhir",
+        "correct": true
+      },
+      {
+        "text": "kelas-x",
+        "correct": false
+      },
+      {
+        "text": "nilai-siswa",
+        "correct": false
+      },
+      {
+        "text": "2nilai",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Nama variabel boleh memakai huruf, angka (bukan di awal), dan garis bawah, tanpa spasi atau tanda hubung."
+  },
+  {
+    "id": "KKA-048",
+    "topik": "Python Dasar",
+    "materi": "Operator Aritmatika",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Jika program print(14 % 4) dijalankan, nilai yang muncul di layar adalah ...",
+    "options": [
+      {
+        "text": "3.5",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": true
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "0",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "14 dibagi 4 bersisa 2, jadi 14 % 4 = 2."
+  },
+  {
+    "id": "KKA-049",
+    "topik": "Python Dasar",
+    "materi": "Operator Aritmatika",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perintah print(23 // 4) dan print(23 % 4) berturut-turut menampilkan ...",
+    "options": [
+      {
+        "text": "5 dan 5",
+        "correct": false
+      },
+      {
+        "text": "3 dan 3",
+        "correct": false
+      },
+      {
+        "text": "5 dan 4",
+        "correct": false
+      },
+      {
+        "text": "5 dan 3",
+        "correct": true
+      },
+      {
+        "text": "3 dan 5",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "23 // 4 = 5 (pembagian bulat) dan 23 % 4 = 3 (sisa pembagian)."
+  },
+  {
+    "id": "KKA-050",
+    "topik": "Python Dasar",
+    "materi": "Input Bilangan",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Agar angka yang diketik pengguna bisa dihitung, penulisannya yang benar adalah ...",
+    "options": [
+      {
+        "text": "tinggi = int(\"Tinggi: \")",
+        "correct": false
+      },
+      {
+        "text": "tinggi = input(int(\"Tinggi: \"))",
+        "correct": false
+      },
+      {
+        "text": "tinggi = input(\"Tinggi: \") + 1",
+        "correct": false
+      },
+      {
+        "text": "tinggi = input(\"Tinggi: \")",
+        "correct": false
+      },
+      {
+        "text": "tinggi = int(input(\"Tinggi: \"))",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "input() menghasilkan teks, jadi perlu dibungkus int() agar menjadi bilangan bulat."
+  },
+  {
+    "id": "KKA-051",
+    "topik": "Python Dasar",
+    "materi": "Urutan Operasi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Jalankan di kepalamu: print(3 + 4 * 2). Angka berapa yang tercetak?",
+    "options": [
+      {
+        "text": "11",
+        "correct": true
+      },
+      {
+        "text": "20",
+        "correct": false
+      },
+      {
+        "text": "10",
+        "correct": false
+      },
+      {
+        "text": "9",
+        "correct": false
+      },
+      {
+        "text": "14",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Perkalian dikerjakan sebelum penjumlahan: 3 + (4 × 2) = 3 + 8 = 11."
+  },
+  {
+    "id": "KKA-052",
+    "topik": "Python Dasar",
+    "materi": "Urutan Operasi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Program print((3 + 4) * 2) menampilkan bilangan ...",
+    "options": [
+      {
+        "text": "11",
+        "correct": false
+      },
+      {
+        "text": "14",
+        "correct": true
+      },
+      {
+        "text": "24",
+        "correct": false
+      },
+      {
+        "text": "10",
+        "correct": false
+      },
+      {
+        "text": "12",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Tanda kurung dikerjakan dulu: (3 + 4) = 7, lalu 7 × 2 = 14."
+  },
+  {
+    "id": "KKA-053",
+    "topik": "Python Dasar",
+    "materi": "Operator Penugasan",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perhatikan program berikut:\nharga = 20\nharga += 8\nprint(harga)\n\nNilai yang tercetak adalah ...",
+    "options": [
+      {
+        "text": "20",
+        "correct": false
+      },
+      {
+        "text": "12",
+        "correct": false
+      },
+      {
+        "text": "28",
+        "correct": true
+      },
+      {
+        "text": "8",
+        "correct": false
+      },
+      {
+        "text": "160",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "harga mula-mula 20, lalu ditambah 8 menjadi 28."
+  },
+  {
+    "id": "KKA-054",
+    "topik": "Python Dasar",
+    "materi": "Tipe Data",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perintah type(8.25) menghasilkan ...",
+    "options": [
+      {
+        "text": "<class 'str'>",
+        "correct": false
+      },
+      {
+        "text": "<class 'bool'>",
+        "correct": false
+      },
+      {
+        "text": "<class 'list'>",
+        "correct": false
+      },
+      {
+        "text": "<class 'float'>",
+        "correct": true
+      },
+      {
+        "text": "<class 'int'>",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "8.25 adalah bilangan desimal, jadi tipenya float."
+  },
+  {
+    "id": "KKA-055",
+    "topik": "Python Dasar",
+    "materi": "Operator Pembagian",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah ini mencetak tiga baris. Berapa isi baris ketiganya?\np = 14\nq = 4\nprint(p / q)\nprint(p // q)\nprint(p % q)",
+    "options": [
+      {
+        "text": "3.5",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "3.0",
+        "correct": false
+      },
+      {
+        "text": "4",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Baris pertama 14 / 4 = 3.5, baris kedua 14 // 4 = 3, dan baris ketiga 14 % 4 = 2."
+  },
+  {
+    "id": "KKA-056",
+    "topik": "Python Dasar",
+    "materi": "Teks dan Angka",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Dua baris program ini:\nprint(\"7\" + \"4\")\nprint(7 + 4)\nApa yang muncul pada baris pertama dan kedua?",
+    "options": [
+      {
+        "text": "74 dan 11",
+        "correct": true
+      },
+      {
+        "text": "11 dan 11",
+        "correct": false
+      },
+      {
+        "text": "74 dan 74",
+        "correct": false
+      },
+      {
+        "text": "47 dan 11",
+        "correct": false
+      },
+      {
+        "text": "11 dan 74",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "\"7\" + \"4\" menggabungkan dua teks menjadi \"74\", sedangkan 7 + 4 = 11."
+  },
+  {
+    "id": "KKA-057",
+    "topik": "Python Dasar",
+    "materi": "f-string",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah memakai f-string untuk menampilkan kota dan suhu. Apa yang tercetak?\nkota = \"Mojokerto\"\nsuhu = 28\nprint(f\"Kota: {kota}, Suhu: {suhu}\")",
+    "options": [
+      {
+        "text": "Kota: Mojokerto, Suhu: {suhu}",
+        "correct": false
+      },
+      {
+        "text": "Kota: Mojokerto, Suhu: 28",
+        "correct": true
+      },
+      {
+        "text": "Kota: {kota}, Suhu: {suhu}",
+        "correct": false
+      },
+      {
+        "text": "Kota: Mojokerto Suhu: 28",
+        "correct": false
+      },
+      {
+        "text": "Terjadi error",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "f-string mengganti {kota} dengan Mojokerto dan {suhu} dengan 28."
+  },
+  {
+    "id": "KKA-058",
+    "topik": "Python Dasar",
+    "materi": "Case Sensitive",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Dalam Python, nama dan Nama dianggap sebagai dua variabel yang sama.",
+    "options": [
+      {
+        "text": "Benar",
+        "correct": false
+      },
+      {
+        "text": "Salah",
+        "correct": true
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "Python membedakan huruf besar dan kecil, jadi nama dan Nama adalah dua variabel yang berbeda."
+  },
+  {
+    "id": "KKA-059",
+    "topik": "Python Dasar",
+    "materi": "input() dan Tipe Data",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Tandai semua pernyataan yang benar tentang input() dan tipe data.",
+    "options": [
+      {
+        "text": "input() selalu menghasilkan teks (str)",
+        "correct": true
+      },
+      {
+        "text": "Membungkus input() dengan int() membuat hasilnya berupa bilangan bulat",
+        "correct": true
+      },
+      {
+        "text": "\"9\" + \"1\" menghasilkan 10",
+        "correct": false
+      },
+      {
+        "text": "float(\"4.5\") menghasilkan 4.5",
+        "correct": true
+      },
+      {
+        "text": "Variabel bernama Total dan total dianggap sama oleh Python",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "input() menghasilkan str; int() mengubahnya menjadi bilangan bulat; float(\"4.5\") = 4.5. Sebaliknya, \"9\" + \"1\" = \"91\" dan Python membedakan huruf besar-kecil."
+  },
+  {
+    "id": "KKA-060",
+    "topik": "Python Dasar",
+    "materi": "Operator Aritmatika",
+    "bentuk": "MATCH",
+    "level": "Sukar",
+    "stem": "Jodohkan operator Python di bawah ini dengan arti kegunaannya.",
+    "options": [],
+    "answer": "- → Pengurangan; * → Perkalian; / → Pembagian; % → Sisa pembagian",
+    "explanation": "Tanda - mengurangi, * mengalikan, / membagi, dan % menghasilkan sisa pembagian.",
+    "pairs": [
+      [
+        "-",
+        "Pengurangan"
+      ],
+      [
+        "*",
+        "Perkalian"
+      ],
+      [
+        "/",
+        "Pembagian"
+      ],
+      [
+        "%",
+        "Sisa pembagian"
+      ]
+    ]
+  },
+  {
+    "id": "KKA-061",
+    "topik": "Selection (Percabangan)",
+    "materi": "Kata Kunci if",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Untuk memeriksa suatu kondisi lalu memilih langkah berikutnya, Python memakai kata kunci ...",
+    "options": [
+      {
+        "text": "else",
+        "correct": false
+      },
+      {
+        "text": "for",
+        "correct": false
+      },
+      {
+        "text": "if",
+        "correct": true
+      },
+      {
+        "text": "while",
+        "correct": false
+      },
+      {
+        "text": "def",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Percabangan dalam Python memakai if, bersama elif dan else."
+  },
+  {
+    "id": "KKA-062",
+    "topik": "Selection (Percabangan)",
+    "materi": "Operator Perbandingan",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Tanda apa yang dipakai Python untuk menanyakan 'apakah a sama dengan b'?",
+    "options": [
+      {
+        "text": "!=",
+        "correct": false
+      },
+      {
+        "text": "<>",
+        "correct": false
+      },
+      {
+        "text": "=",
+        "correct": false
+      },
+      {
+        "text": "==",
+        "correct": true
+      },
+      {
+        "text": "=>",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Tanda == membandingkan apakah dua nilai sama; satu tanda = dipakai untuk memberi nilai."
+  },
+  {
+    "id": "KKA-063",
+    "topik": "Selection (Percabangan)",
+    "materi": "Indentasi",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Tanda apa yang wajib ada di ujung baris if?",
+    "options": [
+      {
+        "text": "Titik (.)",
+        "correct": false
+      },
+      {
+        "text": "Koma (,)",
+        "correct": false
+      },
+      {
+        "text": "Tanda seru (!)",
+        "correct": false
+      },
+      {
+        "text": "Titik koma (;)",
+        "correct": false
+      },
+      {
+        "text": "Titik dua (:)",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Baris if diakhiri titik dua, lalu isi bloknya ditulis menjorok (indentasi)."
+  },
+  {
+    "id": "KKA-064",
+    "topik": "Selection (Percabangan)",
+    "materi": "if-else",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Program di bawah memeriksa poin 75 dengan batas lulus 60. Apa yang tercetak?\npoin = 75\nif poin >= 60:\n    print(\"Lulus\")\nelse:\n    print(\"Tidak Lulus\")",
+    "options": [
+      {
+        "text": "Lulus",
+        "correct": true
+      },
+      {
+        "text": "Tidak Lulus",
+        "correct": false
+      },
+      {
+        "text": "Tidak ada output",
+        "correct": false
+      },
+      {
+        "text": "Terjadi error",
+        "correct": false
+      },
+      {
+        "text": "Lulus dan Tidak Lulus",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "75 >= 60 bernilai benar, jadi cabang if yang dijalankan dan yang tampil adalah 'Lulus'."
+  },
+  {
+    "id": "KKA-065",
+    "topik": "Selection (Percabangan)",
+    "materi": "if-else",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Seorang siswa mendapat poin 45. Program berikut menentukan kelulusannya dengan batas 60:\nif poin >= 60:\n    print(\"Lulus\")\nelse:\n    print(\"Tidak Lulus\")\nApa yang akan tampil di layar?",
+    "options": [
+      {
+        "text": "Lulus",
+        "correct": false
+      },
+      {
+        "text": "Tidak Lulus",
+        "correct": true
+      },
+      {
+        "text": "Terjadi error",
+        "correct": false
+      },
+      {
+        "text": "Tidak ada output",
+        "correct": false
+      },
+      {
+        "text": "Belum Lulus",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "45 < 60, jadi kondisi salah dan cabang else yang dijalankan: tampil 'Tidak Lulus'."
+  },
+  {
+    "id": "KKA-066",
+    "topik": "Selection (Percabangan)",
+    "materi": "Urutan Kondisi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perhatikan program berikut:\nangka = 92\nif angka >= 50:\n    print(\"Cukup\")\nelif angka >= 80:\n    print(\"Baik Sekali\")\n\nOutput yang tampil adalah ...",
+    "options": [
+      {
+        "text": "Terjadi error",
+        "correct": false
+      },
+      {
+        "text": "Tidak Cukup",
+        "correct": false
+      },
+      {
+        "text": "Cukup",
+        "correct": true
+      },
+      {
+        "text": "Baik Sekali",
+        "correct": false
+      },
+      {
+        "text": "Cukup dan Baik Sekali",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Python memeriksa kondisi dari atas; kondisi pertama (92 >= 50) sudah benar, sehingga elif dilewati."
+  },
+  {
+    "id": "KKA-067",
+    "topik": "Selection (Percabangan)",
+    "materi": "Urutan Kondisi",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Pada program penentu predikat huruf, kondisi harus disusun bagaimana agar angka 88 tepat mendapat 'B'?",
+    "options": [
+      {
+        "text": "Urutan kondisi tidak berpengaruh pada hasil",
+        "correct": false
+      },
+      {
+        "text": "Pakai if saja tanpa elif",
+        "correct": false
+      },
+      {
+        "text": "Periksa dari angka tengah dulu (80, lalu 90, 70, 60)",
+        "correct": false
+      },
+      {
+        "text": "Periksa dari angka terbesar dulu (90, lalu 80, 70, 60)",
+        "correct": true
+      },
+      {
+        "text": "Periksa dari angka terkecil dulu (60, lalu 70, 80, 90)",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kondisi diperiksa dari atas; bila 60 diperiksa dulu, angka 88 langsung masuk cabang pertama dan tidak pernah mencapai 80."
+  },
+  {
+    "id": "KKA-068",
+    "topik": "Selection (Percabangan)",
+    "materi": "Predikat Nilai",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sebuah sekolah memakai predikat: 85–100 Istimewa, 75–84 Baik, 65–74 Cukup, di bawah 65 Perlu Bimbingan. Angka 78 termasuk predikat ...",
+    "options": [
+      {
+        "text": "Cukup",
+        "correct": false
+      },
+      {
+        "text": "Perlu Bimbingan",
+        "correct": false
+      },
+      {
+        "text": "Sangat Baik",
+        "correct": false
+      },
+      {
+        "text": "Istimewa",
+        "correct": false
+      },
+      {
+        "text": "Baik",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Angka 78 berada pada rentang 75–84, yaitu Baik."
+  },
+  {
+    "id": "KKA-069",
+    "topik": "Selection (Percabangan)",
+    "materi": "Kategori Usia",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Menurut ketentuan kelompok belajar (kelompok A untuk usia 6–8, kelompok B untuk usia 9–11, kelompok C untuk usia 12–14, kelompok D untuk usia 15–17), anak berusia 10 tahun masuk kelompok ...",
+    "options": [
+      {
+        "text": "Kelompok B",
+        "correct": true
+      },
+      {
+        "text": "Kelompok C",
+        "correct": false
+      },
+      {
+        "text": "Kelompok D",
+        "correct": false
+      },
+      {
+        "text": "Kelompok E",
+        "correct": false
+      },
+      {
+        "text": "Kelompok A",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Usia 10 berada pada rentang 9–11, yaitu kelompok B."
+  },
+  {
+    "id": "KKA-070",
+    "topik": "Selection (Percabangan)",
+    "materi": "Tarif Parkir",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sebuah tempat parkir memakai tarif berikut: sampai 1 jam Rp3.000; lebih dari 1 sampai 2 jam Rp6.000; lebih dari 2 sampai 4 jam Rp9.000; lebih dari 4 jam Rp15.000. Berapa tarif untuk kendaraan yang parkir selama 3 jam?",
+    "options": [
+      {
+        "text": "Rp3.000",
+        "correct": false
+      },
+      {
+        "text": "Rp9.000",
+        "correct": true
+      },
+      {
+        "text": "Rp15.000",
+        "correct": false
+      },
+      {
+        "text": "Rp12.000",
+        "correct": false
+      },
+      {
+        "text": "Rp6.000",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Parkir 3 jam masuk rentang lebih dari 2 sampai 4 jam, tarifnya Rp9.000."
+  },
+  {
+    "id": "KKA-071",
+    "topik": "Selection (Percabangan)",
+    "materi": "Status Kecepatan",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Menurut ketentuan kategori suhu udara (di bawah 15 Dingin, 15–24 Sejuk, 25–30 Hangat, di atas 30 Panas), suhu 27 derajat termasuk kategori ...",
+    "options": [
+      {
+        "text": "Dingin",
+        "correct": false
+      },
+      {
+        "text": "Sejuk",
+        "correct": false
+      },
+      {
+        "text": "Hangat",
+        "correct": true
+      },
+      {
+        "text": "Panas",
+        "correct": false
+      },
+      {
+        "text": "Lembap",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Suhu 27 berada pada rentang 25–30, yaitu Hangat."
+  },
+  {
+    "id": "KKA-072",
+    "topik": "Selection (Percabangan)",
+    "materi": "if-elif-else",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah memberi huruf mutu untuk angka 78. Huruf apa yang tercetak?\nangka = 78\nif angka >= 90:\n    print(\"A\")\nelif angka >= 70:\n    print(\"B\")\nelif angka >= 60:\n    print(\"C\")\nelse:\n    print(\"D\")",
+    "options": [
+      {
+        "text": "D",
+        "correct": false
+      },
+      {
+        "text": "Tidak ada output",
+        "correct": false
+      },
+      {
+        "text": "A",
+        "correct": false
+      },
+      {
+        "text": "B",
+        "correct": true
+      },
+      {
+        "text": "C",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "78 tidak mencapai 90, tetapi mencapai 70, jadi yang tercetak adalah 'B'."
+  },
+  {
+    "id": "KKA-073",
+    "topik": "Selection (Percabangan)",
+    "materi": "Operator Logika and",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Untuk naik kelas, dua syarat harus dipenuhi sekaligus: rata-rata sekurang-kurangnya 70 dan kehadiran sekurang-kurangnya 75. Raka mendapat rata-rata 65 dengan kehadiran 90. Bagaimana keputusan untuk Raka?",
+    "options": [
+      {
+        "text": "Naik kelas",
+        "correct": false
+      },
+      {
+        "text": "Tidak dapat ditentukan",
+        "correct": false
+      },
+      {
+        "text": "Naik kelas bersyarat",
+        "correct": false
+      },
+      {
+        "text": "Mengulang semua mata pelajaran",
+        "correct": false
+      },
+      {
+        "text": "Tidak naik kelas",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Syarat nilai tidak terpenuhi (65 < 70), jadi Raka tidak naik kelas meskipun kehadirannya cukup."
+  },
+  {
+    "id": "KKA-074",
+    "topik": "Selection (Percabangan)",
+    "materi": "Genap atau Ganjil",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah memeriksa apakah bilangan 12 genap atau ganjil. Apa yang tercetak?\nbil = 12\nif bil % 2 == 0:\n    print(\"Genap\")\nelse:\n    print(\"Ganjil\")",
+    "options": [
+      {
+        "text": "Genap",
+        "correct": true
+      },
+      {
+        "text": "Terjadi error",
+        "correct": false
+      },
+      {
+        "text": "Tidak ada output",
+        "correct": false
+      },
+      {
+        "text": "Genap dan Ganjil",
+        "correct": false
+      },
+      {
+        "text": "Ganjil",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "12 habis dibagi 2 (12 % 2 = 0), jadi yang tampil adalah 'Genap'."
+  },
+  {
+    "id": "KKA-075",
+    "topik": "Selection (Percabangan)",
+    "materi": "Kesalahan Tipe Data",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah meminta tinggi badan, lalu membandingkannya dengan 170:\ntinggi = input(\"Tinggi: \")\nif tinggi >= 170:\n    print(\"Tinggi\")\nPengguna mengetik 175. Apa yang terjadi saat program berjalan?",
+    "options": [
+      {
+        "text": "Terjadi ValueError",
+        "correct": false
+      },
+      {
+        "text": "Terjadi TypeError karena tinggi masih berupa teks",
+        "correct": true
+      },
+      {
+        "text": "Menampilkan \"Tinggi\"",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan \"Tidak tinggi\"",
+        "correct": false
+      },
+      {
+        "text": "Terjadi SyntaxError",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "input() menghasilkan teks, sedangkan 170 adalah bilangan; membandingkan teks dengan bilangan menimbulkan TypeError."
+  },
+  {
+    "id": "KKA-076",
+    "topik": "Selection (Percabangan)",
+    "materi": "Operator Penugasan vs Perbandingan",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Dalam Python, tanda == dipakai untuk memberi nilai ke sebuah variabel.",
+    "options": [
+      {
+        "text": "Salah",
+        "correct": true
+      },
+      {
+        "text": "Benar",
+        "correct": false
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "Tanda == dipakai untuk membandingkan dua nilai; memberi nilai memakai satu tanda =, misalnya x = 5."
+  },
+  {
+    "id": "KKA-077",
+    "topik": "Selection (Percabangan)",
+    "materi": "Konsep Percabangan",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Beri tanda pada semua pernyataan yang benar tentang percabangan dalam Python.",
+    "options": [
+      {
+        "text": "elif dipakai bila ada lebih dari dua kemungkinan",
+        "correct": true
+      },
+      {
+        "text": "Python memeriksa kondisi dari atas ke bawah",
+        "correct": true
+      },
+      {
+        "text": "Indentasi tidak berpengaruh di dalam blok if",
+        "correct": false
+      },
+      {
+        "text": "Begitu satu kondisi benar, kondisi di bawahnya dilewati",
+        "correct": true
+      },
+      {
+        "text": "else wajib selalu ditulis setelah if",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "elif menambah kemungkinan, kondisi diperiksa berurutan dari atas, dan cabang yang sudah benar menghentikan pemeriksaan; indentasi wajib, sedangkan else boleh tidak ditulis."
+  },
+  {
+    "id": "KKA-078",
+    "topik": "Selection (Percabangan)",
+    "materi": "Operator Perbandingan",
+    "bentuk": "MATCH",
+    "level": "Sukar",
+    "stem": "Pasangkan lambang perbandingan pada kolom kiri dengan makna yang sesuai.",
+    "options": [],
+    "answer": "< → Lebih kecil; >= → Lebih besar atau sama dengan; == → Sama dengan; != → Tidak sama dengan",
+    "explanation": "< berarti lebih kecil, >= berarti lebih besar atau sama dengan, == berarti sama dengan, dan != berarti tidak sama dengan.",
+    "pairs": [
+      [
+        "<",
+        "Lebih kecil"
+      ],
+      [
+        ">=",
+        "Lebih besar atau sama dengan"
+      ],
+      [
+        "==",
+        "Sama dengan"
+      ],
+      [
+        "!=",
+        "Tidak sama dengan"
+      ]
+    ]
+  },
+  {
+    "id": "KKA-079",
+    "topik": "Looping (Perulangan)",
+    "materi": "Kata Kunci while",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Perulangan yang terus berjalan sampai kondisinya menjadi salah memakai kata kunci ...",
+    "options": [
+      {
+        "text": "print",
+        "correct": false
+      },
+      {
+        "text": "for",
+        "correct": false
+      },
+      {
+        "text": "while",
+        "correct": true
+      },
+      {
+        "text": "if",
+        "correct": false
+      },
+      {
+        "text": "def",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "while mengulang perintah selama kondisinya masih benar."
+  },
+  {
+    "id": "KKA-080",
+    "topik": "Looping (Perulangan)",
+    "materi": "Kata Kunci for",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Untuk mengulang setiap isi sebuah list satu per satu, Python memakai kata kunci ...",
+    "options": [
+      {
+        "text": "while",
+        "correct": false
+      },
+      {
+        "text": "return",
+        "correct": false
+      },
+      {
+        "text": "break",
+        "correct": false
+      },
+      {
+        "text": "for",
+        "correct": true
+      },
+      {
+        "text": "if",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "for dipakai untuk mengulang isi list atau deret yang jumlahnya sudah diketahui."
+  },
+  {
+    "id": "KKA-081",
+    "topik": "Looping (Perulangan)",
+    "materi": "Fungsi range()",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Jika kita menulis range(2, 7), bilangan apa saja yang akan muncul?",
+    "options": [
+      {
+        "text": "2, 3, 4, 5, 6, 7",
+        "correct": false
+      },
+      {
+        "text": "1, 2, 3, 4, 5, 6",
+        "correct": false
+      },
+      {
+        "text": "2, 3, 4, 5",
+        "correct": false
+      },
+      {
+        "text": "0, 1, 2, 3, 4, 5",
+        "correct": false
+      },
+      {
+        "text": "2, 3, 4, 5, 6",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "range(2, 7) mulai dari 2 dan berhenti sebelum 7."
+  },
+  {
+    "id": "KKA-082",
+    "topik": "Looping (Perulangan)",
+    "materi": "Fungsi range()",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Deret angka yang dihasilkan range(3, 13, 3) adalah ...",
+    "options": [
+      {
+        "text": "3, 6, 9, 12",
+        "correct": true
+      },
+      {
+        "text": "3, 6, 9",
+        "correct": false
+      },
+      {
+        "text": "3, 6, 9, 12, 15",
+        "correct": false
+      },
+      {
+        "text": "1, 4, 7, 10",
+        "correct": false
+      },
+      {
+        "text": "3, 5, 7, 9",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "range(3, 13, 3) mulai dari 3, meloncat 3, dan berhenti sebelum 13."
+  },
+  {
+    "id": "KKA-083",
+    "topik": "Looping (Perulangan)",
+    "materi": "Fungsi range()",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Jika range(6, 1, -1) diubah menjadi list, isinya adalah ...",
+    "options": [
+      {
+        "text": "6, 5, 4, 3",
+        "correct": false
+      },
+      {
+        "text": "6, 5, 4, 3, 2",
+        "correct": true
+      },
+      {
+        "text": "6, 5, 4, 3, 2, 1",
+        "correct": false
+      },
+      {
+        "text": "1, 2, 3, 4, 5, 6",
+        "correct": false
+      },
+      {
+        "text": "2, 3, 4, 5, 6",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "range(6, 1, -1) mulai dari 6, turun 1, dan berhenti sebelum 1."
+  },
+  {
+    "id": "KKA-084",
+    "topik": "Looping (Perulangan)",
+    "materi": "Bagian while",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Agar perulangan while berjalan dengan benar, tiga hal berikut wajib disiapkan: ...",
+    "options": [
+      {
+        "text": "def, parameter, dan return",
+        "correct": false
+      },
+      {
+        "text": "Variabel, operator, dan fungsi",
+        "correct": false
+      },
+      {
+        "text": "Nilai awal, kondisi, dan perubahan nilai",
+        "correct": true
+      },
+      {
+        "text": "Input, proses, dan output",
+        "correct": false
+      },
+      {
+        "text": "if, elif, dan else",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "while membutuhkan nilai awal, kondisi berhenti, dan perubahan nilai agar tidak berputar selamanya."
+  },
+  {
+    "id": "KKA-085",
+    "topik": "Looping (Perulangan)",
+    "materi": "Infinite Loop",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Apa yang terjadi jika program ini dijalankan?\nnilai = 5\nwhile nilai <= 20:\n    print(nilai)",
+    "options": [
+      {
+        "text": "Menampilkan pesan error",
+        "correct": false
+      },
+      {
+        "text": "Tidak menampilkan apa-apa",
+        "correct": false
+      },
+      {
+        "text": "Menampilkan angka 5 sampai 20 lalu berhenti",
+        "correct": false
+      },
+      {
+        "text": "Berjalan terus tanpa henti karena nilai tidak pernah berubah",
+        "correct": true
+      },
+      {
+        "text": "Berhenti setelah menampilkan angka 20 kali",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "nilai selalu 5 sehingga kondisi nilai <= 20 selalu benar; tidak ada perubahan nilai di dalam perulangan."
+  },
+  {
+    "id": "KKA-086",
+    "topik": "Looping (Perulangan)",
+    "materi": "break",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Saat program menemukan perintah break di tengah perulangan, yang terjadi adalah ...",
+    "options": [
+      {
+        "text": "Melewati satu putaran perulangan",
+        "correct": false
+      },
+      {
+        "text": "Mengulang perulangan dari awal",
+        "correct": false
+      },
+      {
+        "text": "Menghentikan seluruh program selamanya",
+        "correct": false
+      },
+      {
+        "text": "Melanjutkan ke putaran berikutnya",
+        "correct": false
+      },
+      {
+        "text": "Menghentikan perulangan seketika",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "break langsung keluar dari perulangan yang sedang berjalan."
+  },
+  {
+    "id": "KKA-087",
+    "topik": "Looping (Perulangan)",
+    "materi": "continue",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Dalam sebuah perulangan, continue berfungsi untuk ...",
+    "options": [
+      {
+        "text": "Melewati sisa perintah pada putaran ini, lalu lanjut ke putaran berikutnya",
+        "correct": true
+      },
+      {
+        "text": "Menghentikan perulangan seketika",
+        "correct": false
+      },
+      {
+        "text": "Mengulang perulangan dari awal",
+        "correct": false
+      },
+      {
+        "text": "Keluar dari program",
+        "correct": false
+      },
+      {
+        "text": "Menghentikan seluruh program selamanya",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "continue melompati sisa perintah pada putaran ini dan langsung lanjut ke putaran berikutnya."
+  },
+  {
+    "id": "KKA-088",
+    "topik": "Looping (Perulangan)",
+    "materi": "break",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Program di bawah mencetak angka sampai menemui perintah break. Angka apa saja yang tercetak?\nfor angka in range(1, 9):\n    if angka == 6:\n        break\n    print(angka)",
+    "options": [
+      {
+        "text": "1, 2, 3, 4, 5, 6, 7",
+        "correct": false
+      },
+      {
+        "text": "1, 2, 3, 4, 5",
+        "correct": true
+      },
+      {
+        "text": "1, 2, 3, 4, 5, 6",
+        "correct": false
+      },
+      {
+        "text": "6, 7, 8",
+        "correct": false
+      },
+      {
+        "text": "1 sampai 8",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Perulangan berhenti saat angka mencapai 6, sebelum angka 6 sempat dicetak."
+  },
+  {
+    "id": "KKA-089",
+    "topik": "Looping (Perulangan)",
+    "materi": "continue",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perulangan berikut memakai continue untuk melompati bilangan genap. Bilangan apa saja yang akhirnya tercetak?\nfor angka in range(1, 9):\n    if angka % 2 == 0:\n        continue\n    print(angka)",
+    "options": [
+      {
+        "text": "1, 2, 3, 4, 5, 6, 7, 8",
+        "correct": false
+      },
+      {
+        "text": "1, 3, 5",
+        "correct": false
+      },
+      {
+        "text": "1, 3, 5, 7",
+        "correct": true
+      },
+      {
+        "text": "2, 4, 6, 8",
+        "correct": false
+      },
+      {
+        "text": "1 sampai 8",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Bilangan genap dilewati oleh continue, sehingga yang tercetak hanya bilangan ganjil 1, 3, 5, dan 7."
+  },
+  {
+    "id": "KKA-090",
+    "topik": "Looping (Perulangan)",
+    "materi": "Akumulator",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah menjumlahkan bilangan 1 sampai 12. Berapa hasil akhirnya?\njumlah = 0\nfor bil in range(1, 13):\n    jumlah = jumlah + bil\nprint(jumlah)",
+    "options": [
+      {
+        "text": "12",
+        "correct": false
+      },
+      {
+        "text": "13",
+        "correct": false
+      },
+      {
+        "text": "144",
+        "correct": false
+      },
+      {
+        "text": "78",
+        "correct": true
+      },
+      {
+        "text": "66",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "1 + 2 + ... + 12 = 78."
+  },
+  {
+    "id": "KKA-091",
+    "topik": "Looping (Perulangan)",
+    "materi": "break",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Perulangan berikut berhenti begitu angka mencapai 18. Ada berapa bilangan yang sempat muncul?\nfor angka in range(1, 31):\n    if angka == 18:\n        break\n    print(angka)",
+    "options": [
+      {
+        "text": "18",
+        "correct": false
+      },
+      {
+        "text": "30",
+        "correct": false
+      },
+      {
+        "text": "16",
+        "correct": false
+      },
+      {
+        "text": "31",
+        "correct": false
+      },
+      {
+        "text": "17",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Angka 1 sampai 17 tercetak, lalu perulangan berhenti saat angka mencapai 18."
+  },
+  {
+    "id": "KKA-092",
+    "topik": "Looping (Perulangan)",
+    "materi": "continue",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Perulangan di bawah mencetak bilangan 1 sampai 15, kecuali kelipatan 4. Berapa bilangan yang muncul?\nfor angka in range(1, 16):\n    if angka % 4 == 0:\n        continue\n    print(angka)",
+    "options": [
+      {
+        "text": "12",
+        "correct": true
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "15",
+        "correct": false
+      },
+      {
+        "text": "11",
+        "correct": false
+      },
+      {
+        "text": "14",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Dari 15 angka, 3 angka (4, 8, dan 12) dilewati, jadi 12 angka tercetak."
+  },
+  {
+    "id": "KKA-093",
+    "topik": "Looping (Perulangan)",
+    "materi": "Nested Loop",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program bersarang di bawah ini mencetak tanda pagar dalam beberapa baris. Berapa baris yang dihasilkan?\nfor baris in range(1, 5):\n    for kolom in range(1, 4):\n        print(\"#\", end=\" \")\n    print()",
+    "options": [
+      {
+        "text": "6",
+        "correct": false
+      },
+      {
+        "text": "4",
+        "correct": true
+      },
+      {
+        "text": "12",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Perulangan luar berjalan 4 kali, jadi tercetak 4 baris (masing-masing berisi 3 tanda pagar)."
+  },
+  {
+    "id": "KKA-094",
+    "topik": "Looping (Perulangan)",
+    "materi": "while vs for",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Baik while maupun for sama-sama mengharuskan kita menulis sendiri nilai awal, kondisi, dan perubahan nilai.",
+    "options": [
+      {
+        "text": "Benar",
+        "correct": false
+      },
+      {
+        "text": "Salah",
+        "correct": true
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "while membutuhkan nilai awal, kondisi, dan perubahan nilai yang ditulis manual; for tidak, karena perubahan nilai diatur otomatis lewat range() atau list."
+  },
+  {
+    "id": "KKA-095",
+    "topik": "Looping (Perulangan)",
+    "materi": "while vs for",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Manakah pernyataan di bawah ini yang benar tentang while dan for? Tandai semuanya.",
+    "options": [
+      {
+        "text": "while cocok dipakai bila jumlah pengulangan belum pasti",
+        "correct": true
+      },
+      {
+        "text": "for cocok dipakai untuk mengulang range() atau isi list",
+        "correct": true
+      },
+      {
+        "text": "while tidak membutuhkan perubahan nilai",
+        "correct": false
+      },
+      {
+        "text": "for mengatur perubahan nilai secara otomatis",
+        "correct": true
+      },
+      {
+        "text": "while dan for tidak mungkin menghasilkan keluaran yang sama",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "while untuk pengulangan yang jumlahnya belum pasti, for untuk range() atau list dan mengatur perubahan nilai sendiri; keduanya bisa menghasilkan keluaran yang sama."
+  },
+  {
+    "id": "KKA-096",
+    "topik": "Looping (Perulangan)",
+    "materi": "Menampilkan 1-5",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Di antara potongan program berikut, mana saja yang mencetak bilangan 1, 2, 3, 4, dan 5?",
+    "options": [
+      {
+        "text": "for i in range(2, 7):\n    print(i)",
+        "correct": false
+      },
+      {
+        "text": "n = 1\nwhile n <= 5:\n    print(n)\n    n += 1",
+        "correct": true
+      },
+      {
+        "text": "for i in range(1, 6):\n    print(i)",
+        "correct": true
+      },
+      {
+        "text": "for i in range(5):\n    print(i + 1)",
+        "correct": true
+      },
+      {
+        "text": "n = 1\nwhile n < 5:\n    print(n)\n    n += 1",
+        "correct": false
+      }
+    ],
+    "answer": "B,C,D",
+    "explanation": "B mengulang 1 sampai 5, C memakai range(1, 6), dan D mencetak i + 1 untuk i = 0 sampai 4; A mencetak 2 sampai 6 dan E hanya sampai 4."
+  },
+  {
+    "id": "KKA-097",
+    "topik": "Array (List)",
+    "materi": "Membuat List",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Tanda apa yang mengapit isi sebuah list dalam Python?",
+    "options": [
+      {
+        "text": "Tanda petik \" \"",
+        "correct": false
+      },
+      {
+        "text": "Tanda pagar #",
+        "correct": false
+      },
+      {
+        "text": "Kurung siku [ ]",
+        "correct": true
+      },
+      {
+        "text": "Kurung biasa ( )",
+        "correct": false
+      },
+      {
+        "text": "Kurung kurawal { }",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "List ditulis di antara kurung siku, misalnya [80, 75, 90]."
+  },
+  {
+    "id": "KKA-098",
+    "topik": "Array (List)",
+    "materi": "Indeks List",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Jika list berisi [10, 20, 30], indeks berapakah yang dipakai untuk mengambil angka 10?",
+    "options": [
+      {
+        "text": "-1",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "10",
+        "correct": false
+      },
+      {
+        "text": "0",
+        "correct": true
+      },
+      {
+        "text": "1",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Indeks pertama dalam list Python adalah 0."
+  },
+  {
+    "id": "KKA-099",
+    "topik": "Array (List)",
+    "materi": "Mengakses List",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Perhatikan program berikut:\nharga = [12000, 15000, 9000, 20000, 11000]\nprint(harga[0])\n\nOutput yang tampil adalah ...",
+    "options": [
+      {
+        "text": "15000",
+        "correct": false
+      },
+      {
+        "text": "11000",
+        "correct": false
+      },
+      {
+        "text": "9000",
+        "correct": false
+      },
+      {
+        "text": "20000",
+        "correct": false
+      },
+      {
+        "text": "12000",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Indeks 0 mengambil data pertama dalam list, yaitu 12000."
+  },
+  {
+    "id": "KKA-100",
+    "topik": "Array (List)",
+    "materi": "Indeks Negatif",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Program di bawah mencetak unsur terakhir dari sebuah list harga. Berapa yang tercetak?\nharga = [12000, 15000, 9000, 20000, 11000]\nprint(harga[-1])",
+    "options": [
+      {
+        "text": "11000",
+        "correct": true
+      },
+      {
+        "text": "12000",
+        "correct": false
+      },
+      {
+        "text": "9000",
+        "correct": false
+      },
+      {
+        "text": "20000",
+        "correct": false
+      },
+      {
+        "text": "15000",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Indeks -1 mengambil data terakhir dalam list, yaitu 11000."
+  },
+  {
+    "id": "KKA-101",
+    "topik": "Array (List)",
+    "materi": "Operasi List",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Metode apa yang dipakai untuk menambah satu data baru di ujung sebuah list?",
+    "options": [
+      {
+        "text": "remove()",
+        "correct": false
+      },
+      {
+        "text": "append()",
+        "correct": true
+      },
+      {
+        "text": "add()",
+        "correct": false
+      },
+      {
+        "text": "insert()",
+        "correct": false
+      },
+      {
+        "text": "push()",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "append() menambahkan data di akhir list."
+  },
+  {
+    "id": "KKA-102",
+    "topik": "Array (List)",
+    "materi": "Operasi List",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "List buah di bawah ini mula-mula berisi 2 nama, lalu ditambah satu nama lagi. Berapa jumlah isinya sekarang?\nbuah = [\"apel\", \"mangga\"]\nbuah.append(\"jeruk\")\nprint(len(buah))",
+    "options": [
+      {
+        "text": "jeruk",
+        "correct": false
+      },
+      {
+        "text": "5",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": true
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "4",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Setelah ditambah jeruk, list berisi 3 data, jadi len(buah) = 3."
+  },
+  {
+    "id": "KKA-103",
+    "topik": "Array (List)",
+    "materi": "Fungsi len()",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Untuk mengetahui ada berapa data di dalam sebuah list, kita memakai fungsi ...",
+    "options": [
+      {
+        "text": "max()",
+        "correct": false
+      },
+      {
+        "text": "count()",
+        "correct": false
+      },
+      {
+        "text": "size()",
+        "correct": false
+      },
+      {
+        "text": "len()",
+        "correct": true
+      },
+      {
+        "text": "sum()",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "len() menghitung jumlah data dalam list."
+  },
+  {
+    "id": "KKA-104",
+    "topik": "Array (List)",
+    "materi": "Fungsi sum()",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Program di bawah menjumlahkan semua skor dalam sebuah list. Berapa hasilnya?\nskor = [70, 80, 90, 60, 75]\nprint(sum(skor))",
+    "options": [
+      {
+        "text": "370",
+        "correct": false
+      },
+      {
+        "text": "380",
+        "correct": false
+      },
+      {
+        "text": "75",
+        "correct": false
+      },
+      {
+        "text": "365",
+        "correct": false
+      },
+      {
+        "text": "375",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "70 + 80 + 90 + 60 + 75 = 375."
+  },
+  {
+    "id": "KKA-105",
+    "topik": "Array (List)",
+    "materi": "Statistik List",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Tiga angka statistik dari list di bawah ini — jumlah, terbesar, terkecil — berturut-turut adalah ...\nangka = [15, 9, 27, 4, 19]\nprint(sum(angka), max(angka), min(angka))",
+    "options": [
+      {
+        "text": "74 27 4",
+        "correct": true
+      },
+      {
+        "text": "74 4 27",
+        "correct": false
+      },
+      {
+        "text": "64 27 4",
+        "correct": false
+      },
+      {
+        "text": "74 27 9",
+        "correct": false
+      },
+      {
+        "text": "74 27 5",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Jumlah 15 + 9 + 27 + 4 + 19 = 74, terbesar 27, dan terkecil 4."
+  },
+  {
+    "id": "KKA-106",
+    "topik": "Array (List)",
+    "materi": "List dan Selection",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah menghitung ada berapa bilangan genap dalam sebuah list. Berapa hasilnya?\nbilangan = [5, 12, 9, 20, 7, 14]\ngenap = 0\nfor x in bilangan:\n    if x % 2 == 0:\n        genap += 1\nprint(genap)",
+    "options": [
+      {
+        "text": "5",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": true
+      },
+      {
+        "text": "4",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "6",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bilangan genap dalam list adalah 12, 20, dan 14, jadi genap = 3."
+  },
+  {
+    "id": "KKA-107",
+    "topik": "Array (List)",
+    "materi": "Mengubah List",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah mengubah isi list stok, lalu mencetaknya. Apa isi baris pertama yang tercetak?\nstok = [4, 9, 12]\nstok.append(7)\nstok[0] = stok[1] + stok[2]\nprint(stok)\nprint(len(stok))",
+    "options": [
+      {
+        "text": "[4, 21, 12, 7]",
+        "correct": false
+      },
+      {
+        "text": "[9, 9, 12, 7]",
+        "correct": false
+      },
+      {
+        "text": "[21, 9, 12, 7]",
+        "correct": true
+      },
+      {
+        "text": "[4, 9, 12, 7]",
+        "correct": false
+      },
+      {
+        "text": "[21, 9, 12]",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Setelah append, list menjadi [4, 9, 12, 7]; lalu stok[0] diganti dengan 9 + 12 = 21."
+  },
+  {
+    "id": "KKA-108",
+    "topik": "Array (List)",
+    "materi": "List dan Counter",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Program di bawah menghitung berapa siswa yang lulus (nilai sekurang-kurangnya 60). Berapa hasilnya?\nnilai = [55, 80, 70, 40, 95]\nlulus = 0\nfor n in nilai:\n    if n >= 60:\n        lulus += 1\nprint(lulus)",
+    "options": [
+      {
+        "text": "5",
+        "correct": false
+      },
+      {
+        "text": "2",
+        "correct": false
+      },
+      {
+        "text": "1",
+        "correct": false
+      },
+      {
+        "text": "3",
+        "correct": true
+      },
+      {
+        "text": "4",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Nilai yang >= 60 adalah 80, 70, dan 95, jadi lulus = 3."
+  },
+  {
+    "id": "KKA-109",
+    "topik": "Array (List)",
+    "materi": "IndexError",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Sebuah list berisi 4 nama. Mengakses unsur kelimanya dengan indeks 4 akan memunculkan IndexError.",
+    "options": [
+      {
+        "text": "Salah",
+        "correct": false
+      },
+      {
+        "text": "Benar",
+        "correct": true
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "List berisi 4 data hanya punya indeks 0 sampai 3, jadi indeks 4 berada di luar jangkauan."
+  },
+  {
+    "id": "KKA-110",
+    "topik": "Array (List)",
+    "materi": "Konsep List",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Lingkari semua pernyataan yang tepat tentang list dalam Python.",
+    "options": [
+      {
+        "text": "Unsur pertama list berada pada indeks 0",
+        "correct": true
+      },
+      {
+        "text": "Indeks -1 menunjuk ke data terakhir",
+        "correct": true
+      },
+      {
+        "text": "Sebuah list hanya boleh berisi satu jenis data",
+        "correct": false
+      },
+      {
+        "text": "Metode append() menambahkan data di ujung list",
+        "correct": true
+      },
+      {
+        "text": "Metode remove() dipakai untuk mengurutkan list",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "Indeks mulai dari 0, [-1] mengambil unsur terakhir, dan append() menambah di akhir; list boleh berisi banyak tipe data dan remove() dipakai untuk menghapus, bukan mengurutkan."
+  },
+  {
+    "id": "KKA-111",
+    "topik": "Searching & Sorting",
+    "materi": "Sequential Search",
+    "bentuk": "PG",
+    "level": "Mudah",
+    "stem": "Cara mencari data dengan mengeceknya satu demi satu mulai dari data pertama disebut ...",
+    "options": [
+      {
+        "text": "Binary search",
+        "correct": false
+      },
+      {
+        "text": "Bubble sort",
+        "correct": false
+      },
+      {
+        "text": "Selection sort",
+        "correct": false
+      },
+      {
+        "text": "Insertion sort",
+        "correct": false
+      },
+      {
+        "text": "Sequential search",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "Sequential search memeriksa data satu per satu dari awal sampai ditemukan."
+  },
+  {
+    "id": "KKA-112",
+    "topik": "Searching & Sorting",
+    "materi": "Binary Search",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Sebelum memakai binary search, kondisi data harus bagaimana?",
+    "options": [
+      {
+        "text": "Data sudah terurut",
+        "correct": true
+      },
+      {
+        "text": "Data tidak terurut",
+        "correct": false
+      },
+      {
+        "text": "Data harus berupa teks",
+        "correct": false
+      },
+      {
+        "text": "Data berjumlah genap",
+        "correct": false
+      },
+      {
+        "text": "Data harus berupa angka",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Binary search membandingkan data yang dicari dengan data tengah, jadi data harus sudah terurut."
+  },
+  {
+    "id": "KKA-113",
+    "topik": "Searching & Sorting",
+    "materi": "Bubble Sort",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Saat bubble sort bekerja, dua data mana yang dibandingkan pada setiap langkah?",
+    "options": [
+      {
+        "text": "Semua data sekaligus",
+        "correct": false
+      },
+      {
+        "text": "Dua data yang bersebelahan",
+        "correct": true
+      },
+      {
+        "text": "Data pertama dan data terakhir",
+        "correct": false
+      },
+      {
+        "text": "Data yang berada di tengah",
+        "correct": false
+      },
+      {
+        "text": "Data yang dipilih secara acak",
+        "correct": false
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bubble sort membandingkan dua data yang bersebelahan, lalu menukarnya bila urutannya salah."
+  },
+  {
+    "id": "KKA-114",
+    "topik": "Searching & Sorting",
+    "materi": "Binary Search",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Dalam daftar terurut [3, 7, 11, 15, 19, 24, 31, 42, 50, 63], binary search mencari angka 24. Unsur mana yang diperiksa paling awal?",
+    "options": [
+      {
+        "text": "31",
+        "correct": false
+      },
+      {
+        "text": "11",
+        "correct": false
+      },
+      {
+        "text": "19",
+        "correct": true
+      },
+      {
+        "text": "24",
+        "correct": false
+      },
+      {
+        "text": "15",
+        "correct": false
+      }
+    ],
+    "answer": "C",
+    "explanation": "Data tengah pertama adalah indeks ke-4 dari 10 data, yaitu 19."
+  },
+  {
+    "id": "KKA-115",
+    "topik": "Searching & Sorting",
+    "materi": "Selection Sort",
+    "bentuk": "BS",
+    "level": "Sukar",
+    "stem": "Cara kerja selection sort adalah menyisipkan tiap data ke tempat yang tepat di bagian yang sudah rapi.",
+    "options": [
+      {
+        "text": "Benar",
+        "correct": false
+      },
+      {
+        "text": "Salah",
+        "correct": true
+      }
+    ],
+    "answer": "Salah",
+    "explanation": "Itu cara kerja insertion sort. Selection sort mencari data terkecil, lalu menukarnya ke posisi depan."
+  },
+  {
+    "id": "KKA-116",
+    "topik": "Machine Learning & AI",
+    "materi": "Pengertian Machine Learning",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Istilah machine learning mengacu pada ...",
+    "options": [
+      {
+        "text": "Cara memperbaiki komputer yang rusak",
+        "correct": false
+      },
+      {
+        "text": "Cara membuat robot berjalan",
+        "correct": false
+      },
+      {
+        "text": "Cara menyimpan data dalam jumlah besar",
+        "correct": false
+      },
+      {
+        "text": "Cara komputer belajar dari data untuk membuat keputusan atau prediksi",
+        "correct": true
+      },
+      {
+        "text": "Cara mengetik program lebih cepat",
+        "correct": false
+      }
+    ],
+    "answer": "D",
+    "explanation": "Machine learning adalah cara komputer belajar dari data untuk membuat keputusan atau prediksi."
+  },
+  {
+    "id": "KKA-117",
+    "topik": "Machine Learning & AI",
+    "materi": "K-Means Clustering",
+    "bentuk": "PG",
+    "level": "Sedang",
+    "stem": "Data pelanggan sebuah toko daring ingin dikelompokkan berdasarkan kesamaan kebiasaan belanja, tanpa ada label sama sekali. Algoritma yang cocok adalah ...",
+    "options": [
+      {
+        "text": "Decision Tree",
+        "correct": false
+      },
+      {
+        "text": "Naive Bayes",
+        "correct": false
+      },
+      {
+        "text": "Regresi Linear",
+        "correct": false
+      },
+      {
+        "text": "Sequential Search",
+        "correct": false
+      },
+      {
+        "text": "K-Means Clustering",
+        "correct": true
+      }
+    ],
+    "answer": "E",
+    "explanation": "K-Means mengelompokkan data berdasarkan kemiripan tanpa label terlebih dahulu."
+  },
+  {
+    "id": "KKA-118",
+    "topik": "Machine Learning & AI",
+    "materi": "Regresi Linear",
+    "bentuk": "PG",
+    "level": "Sukar",
+    "stem": "Toko daring ingin menebak omzet bulan depan dari data omzet sebelumnya. Cara machine learning yang paling cocok adalah ...",
+    "options": [
+      {
+        "text": "Regresi Linear",
+        "correct": true
+      },
+      {
+        "text": "K-Means Clustering",
+        "correct": false
+      },
+      {
+        "text": "Naive Bayes",
+        "correct": false
+      },
+      {
+        "text": "Binary Search",
+        "correct": false
+      },
+      {
+        "text": "Decision Tree",
+        "correct": false
+      }
+    ],
+    "answer": "A",
+    "explanation": "Regresi linear dipakai untuk memprediksi nilai yang kontinu, seperti omzet."
+  },
+  {
+    "id": "KKA-119",
+    "topik": "Machine Learning & AI",
+    "materi": "Chatbot Rule Based",
+    "bentuk": "BS",
+    "level": "Sedang",
+    "stem": "Dalam proyek akhir Bab 2, sebuah chatbot sederhana menjawab pertanyaan pengguna dengan mengikuti aturan if-then yang sudah ditulis.",
+    "options": [
+      {
+        "text": "Salah",
+        "correct": false
+      },
+      {
+        "text": "Benar",
+        "correct": true
+      }
+    ],
+    "answer": "Benar",
+    "explanation": "Chatbot sederhana pada proyek akhir Bab 2 bekerja berdasarkan aturan if-then (rule based)."
+  },
+  {
+    "id": "KKA-120",
+    "topik": "Machine Learning & AI",
+    "materi": "Algoritma Machine Learning",
+    "bentuk": "PGK",
+    "level": "Sukar",
+    "stem": "Pilih semua pernyataan yang benar mengenai machine learning.",
+    "options": [
+      {
+        "text": "Decision Tree memutuskan dengan mengikuti cabang-cabang berdasarkan ciri data",
+        "correct": true
+      },
+      {
+        "text": "Naive Bayes memakai perhitungan peluang untuk mengelompokkan data",
+        "correct": true
+      },
+      {
+        "text": "K-Means membutuhkan data berlabel untuk belajar",
+        "correct": false
+      },
+      {
+        "text": "Regresi Linear dipakai untuk memperkirakan nilai yang kontinu",
+        "correct": true
+      },
+      {
+        "text": "Machine learning bisa bekerja tanpa data sama sekali",
+        "correct": false
+      }
+    ],
+    "answer": "A,B,D",
+    "explanation": "Decision Tree memakai percabangan berdasarkan atribut, Naive Bayes memakai peluang, dan regresi linear memprediksi nilai kontinu; K-Means justru belajar tanpa label dan machine learning selalu membutuhkan data."
+  }
+]

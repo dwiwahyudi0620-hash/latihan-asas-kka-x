@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "contoh-01-sapa.py",
+    "title": "Contoh 1 — Function sederhana (13.2)",
+    "code": "def sapa():\n    print(\"Halo!\")\n    print(\"Selamat belajar Python\")\n\nsapa()\nsapa()\n"
+  },
+  {
+    "filename": "contoh-02-sapa-nama.py",
+    "title": "Contoh 2 — Function dengan satu parameter (13.3)",
+    "code": "def sapa(nama):\n    print(\"Halo,\", nama)\n\nsapa(\"Budi\")\nsapa(\"Citra\")\n"
+  },
+  {
+    "filename": "contoh-03-luas-persegi-panjang.py",
+    "title": "Contoh 3 — Function dengan dua parameter (13.3)",
+    "code": "def luas_persegi_panjang(panjang, lebar):\n    luas = panjang * lebar\n    print(\"Luas =\", luas)\n\nluas_persegi_panjang(8, 5)\n"
+  },
+  {
+    "filename": "contoh-04-hitung-luas-return.py",
+    "title": "Contoh 4 — Function dengan return (13.4)",
+    "code": "def hitung_luas(panjang, lebar):\n    return panjang * lebar\n\nhasil = hitung_luas(8, 5)\nprint(\"Luas =\", hasil)\n\ntotal = hitung_luas(4, 3) + hitung_luas(5, 2)\nprint(total)\n"
+  },
+  {
+    "filename": "contoh-05-print-vs-return.py",
+    "title": "Contoh 5 — print dan return itu berbeda (13.4)",
+    "code": "def tambah(a, b):\n    print(a + b)  # hanya menampilkan, tidak mengembalikan\n\nx = tambah(2, 3)\nprint(x)\n"
+  },
+  {
+    "filename": "contoh-06-cek-lulus.py",
+    "title": "Contoh 6 — Function dengan selection (13.5)",
+    "code": "def cek_lulus(nilai):\n    if nilai >= 60:\n        return \"Lulus\"\n    else:\n        return \"Tidak Lulus\"\n\ndef tentukan_predikat(nilai):\n    if nilai >= 90:\n        return \"A\"\n    elif nilai >= 80:\n        return \"B\"\n    elif nilai >= 70:\n        return \"C\"\n    elif nilai >= 60:\n        return \"D\"\n    else:\n        return \"E\"\n\nprint(cek_lulus(75))\nprint(cek_lulus(50))\nprint(tentukan_predikat(85))\n"
+  },
+  {
+    "filename": "contoh-07-rata-rata-list.py",
+    "title": "Contoh 7 — Function dengan list (13.6)",
+    "code": "def hitung_rata_rata(data):\n    return sum(data) / len(data)\n\nnilai = [80, 75, 90, 65, 85]\nprint(\"Rata-rata:\", hitung_rata_rata(nilai))\n"
+  },
+  {
+    "filename": "contoh-08-salam-default-dan-lokal.py",
+    "title": "Contoh 8 — Nilai bawaan parameter dan variabel lokal (13.7–13.8)",
+    "code": "def salam(nama, sapaan=\"Halo\"):\n    print(sapaan, nama)\n\nsalam(\"Budi\")\nsalam(\"Budi\", \"Selamat pagi\")\n\ndef hitung():\n    hasil = 10\n    print(hasil)\n\nhitung()\ntry:\n    print(hasil)  # error! hasil hanya hidup di dalam function\nexcept NameError as e:\n    print(\"NameError:\", e)\n"
+  }
+]

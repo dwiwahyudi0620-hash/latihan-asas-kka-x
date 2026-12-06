@@ -1,0 +1,107 @@
+{
+ "title": "Materi Ringkas — Koding dan Kecerdasan Artifisial (KKA) Kelas X",
+ "intro": "Materi ini disusun dari kisi-kisi ASAS KKA Kelas X dan Modul \"Implementasi Algoritma dalam Python\" Bagian 13 (materi Fungsi di Python). Bacalah sebelum mengerjakan latihan soal.",
+ "sections": [
+  {
+   "title": "Berpikir Komputasional",
+   "points": [
+    "Berpikir komputasional adalah cara memecahkan masalah secara sistematis dengan konsep-konsep informatika, dan dapat dipakai dalam kehidupan sehari-hari, bukan hanya saat menulis program.",
+    "Empat pilarnya, sesuai urutan pemakaian: dekomposisi, pengenalan pola, abstraksi, lalu algoritma.",
+    "Dekomposisi berarti memecah masalah besar menjadi bagian-bagian kecil yang lebih mudah diselesaikan.",
+    "Pengenalan pola berarti menemukan kesamaan atau pola pada beberapa masalah.",
+    "Abstraksi berarti berfokus pada hal yang pokok dan mengabaikan detail yang tidak penting.",
+    "Algoritma adalah langkah-langkah berurutan yang disusun untuk menyelesaikan suatu masalah.",
+    "Manfaat utamanya: melatih berpikir logis dan sistematis. Kecerdasan artifisial (AI) membantu karena AI mampu mengenali pola dari banyak data."
+   ]
+  },
+  {
+   "title": "Algoritma & Flowchart",
+   "points": [
+    "Algoritma dapat disajikan dalam berbagai bentuk: narasi (kalimat sehari-hari), pseudocode (kata kunci mirip kode program), tabel IPO, dan flowchart (diagram alir).",
+    "Tabel IPO adalah singkatan dari Input – Process – Output: apa yang dimasukkan, bagaimana diolah, dan apa yang dihasilkan.",
+    "Simbol flowchart yang perlu dikenal: oval (lonjong) untuk mulai dan selesai, jajar genjang untuk input/output, persegi panjang untuk proses atau perhitungan, belah ketupat untuk keputusan atau percabangan, dan anak panah untuk arah aliran langkah-langkah.",
+    "Tiga logika pemrograman dalam flowchart: sequence (langkah dikerjakan berurutan), selection (ada percabangan), dan looping (panah kembali ke langkah sebelumnya).",
+    "Urutan mengubah masalah menjadi program: masalah → algoritma → flowchart → program. Flowchart dibuat sebelum program ditulis, sebagai rancangan.",
+    "Pseudocode memakai kata kunci seperti IF – THEN – ELSE, misalnya: IF nilai >= 60 THEN tampil \"Lulus\" ELSE tampil \"Tidak Lulus\"."
+   ]
+  },
+  {
+   "title": "Python Dasar",
+   "points": [
+    "Fungsi `print()` dipakai untuk menampilkan informasi ke layar, sedangkan fungsi `input()` dipakai untuk meminta masukan dari pengguna.",
+    "Hasil `input()` selalu berupa teks (`str`). Untuk membaca bilangan bulat, bungkus dengan `int()`, misalnya `umur = int(input(\"Umur: \"))`.",
+    "Teks (string) ditulis di antara tanda kutip, dan komentar diawali tanda `#`.",
+    "Variabel dipakai untuk menyimpan data. Nama variabel boleh memakai huruf, angka (tidak di awal), dan garis bawah; tidak boleh memakai spasi, tanda hubung, atau kata kunci Python seperti `if` dan `while`.",
+    "Operator aritmatika: `+` tambah, `-` kurang, `*` kali, `/` bagi, `//` pembagian bulat, `%` sisa pembagian, dan `**` pangkat.",
+    "Urutan operasi: tanda kurung dulu, lalu kali/bagi, baru tambah/kurang. Contoh: `2 + 3 * 4` sama dengan 14, sedangkan `(2 + 3) * 4` sama dengan 20.",
+    "Python membedakan huruf besar dan kecil (case sensitive): `print` dan `Print` dianggap berbeda, begitu juga `Nilai` dan `nilai`."
+   ]
+  },
+  {
+   "title": "Selection (Percabangan)",
+   "points": [
+    "Kata kunci percabangan dalam Python adalah `if`, bersama `elif` dan `else`. Baris `if` selalu diakhiri titik dua (`:`) dan isi bloknya ditulis menjorok (indentasi).",
+    "Operator `==` dipakai untuk membandingkan apakah dua nilai sama, sedangkan satu tanda `=` dipakai untuk memberi nilai (penugasan).",
+    "Python memeriksa kondisi dari atas ke bawah; begitu satu kondisi benar, kondisi di bawahnya dilewati. Karena itu, pada predikat nilai kondisi harus diperiksa dari nilai terbesar dulu (misalnya 90, lalu 80, 70, 60).",
+    "`elif` dipakai bila ada lebih dari dua kemungkinan, sedangkan `else` tidak wajib selalu ditulis.",
+    "Beberapa kondisi dapat digabung dengan operator logika, misalnya `and` yang mengharuskan semua syarat terpenuhi sekaligus.",
+    "Hati-hati dengan tipe data: `input()` menghasilkan teks, jadi membandingkan hasilnya langsung dengan bilangan akan menimbulkan `TypeError`; ubah dulu dengan `int()`."
+   ]
+  },
+  {
+   "title": "Looping (Perulangan)",
+   "points": [
+    "`while` dipakai untuk perulangan berdasarkan kondisi (jumlah ulangan belum pasti), sedangkan `for` dipakai untuk mengulang `range()` atau isi list yang jumlahnya sudah diketahui.",
+    "Tiga bagian penting dalam perulangan `while`: nilai awal, kondisi, dan perubahan nilai. Bila nilai tidak pernah berubah, perulangan berjalan terus tanpa henti (infinite loop).",
+    "Fungsi `range()`: `range(1, 6)` menghasilkan 1, 2, 3, 4, 5 (batas akhir tidak termasuk); `range()` juga bisa memakai langkah, misalnya `range(2, 11, 2)` atau langkah negatif `range(5, 0, -1)`.",
+    "Perintah `break` menghentikan perulangan seketika, sedangkan `continue` melewati sisa perintah pada putaran ini lalu lanjut ke putaran berikutnya.",
+    "Akumulator adalah variabel yang menampung hasil penjumlahan sedikit demi sedikit di dalam perulangan, misalnya `total = total + angka`.",
+    "Perulangan dapat bersarang (nested loop): perulangan di dalam perulangan, misalnya untuk mencetak beberapa baris bintang."
+   ]
+  },
+  {
+   "title": "Array (List)",
+   "points": [
+    "List dalam Python ditulis dengan kurung siku, misalnya `[80, 75, 90]`, dan dipakai untuk menyimpan banyak data dalam satu variabel.",
+    "Indeks list dimulai dari 0; indeks `-1` mengambil data terakhir dalam list. Mengakses indeks di luar jangkauan akan menghasilkan `IndexError`.",
+    "Perintah `append()` menambahkan data di akhir list.",
+    "Fungsi yang sering dipakai bersama list: `len()` untuk menghitung jumlah data, `sum()` untuk menjumlahkan, serta `max()` dan `min()` untuk mencari nilai terbesar dan terkecil.",
+    "Isi list dapat diubah lewat indeksnya, misalnya `data[0] = 25`, dan dapat diolah dengan `for` dan `if`, misalnya menghitung berapa data yang memenuhi syarat tertentu.",
+    "List boleh berisi data dengan tipe yang berbeda-beda."
+   ]
+  },
+  {
+   "title": "Searching & Sorting",
+   "points": [
+    "Searching adalah mencari data dalam kumpulan data, sedangkan sorting adalah mengurutkan data.",
+    "Sequential search mencari data dengan memeriksa satu per satu dari awal sampai ditemukan.",
+    "Binary search hanya dapat dipakai bila data sudah terurut; cara kerjanya memeriksa data tengah terlebih dahulu, lalu mempersempit pencarian ke separuh yang sesuai.",
+    "Bubble sort bekerja dengan membandingkan dua data yang bersebelahan, lalu menukarnya bila urutannya salah.",
+    "Selection sort bekerja dengan mencari data terkecil lalu menukarnya ke posisi depan; insertion sort bekerja dengan menyisipkan setiap data ke posisi yang tepat pada bagian yang sudah terurut."
+   ]
+  },
+  {
+   "title": "Machine Learning & AI",
+   "points": [
+    "Machine learning adalah cara komputer belajar dari data untuk membuat keputusan atau prediksi.",
+    "Machine learning selalu membutuhkan data; tanpa data, komputer tidak dapat belajar.",
+    "K-Means Clustering mengelompokkan data berdasarkan kemiripan tanpa diberi label terlebih dahulu.",
+    "Decision Tree mengambil keputusan dengan percabangan berdasarkan atribut data, sedangkan Naive Bayes menggunakan perhitungan peluang untuk mengklasifikasi data.",
+    "Regresi Linear digunakan untuk memprediksi nilai yang kontinu, misalnya memperkirakan harga atau omzet.",
+    "Chatbot sederhana dapat dibuat berdasarkan aturan if-then (rule based): jawaban ditentukan oleh aturan yang sudah ditulis pembuatnya."
+   ]
+  },
+  {
+   "title": "Fungsi di Python",
+   "points": [
+    "Function (fungsi) adalah sekumpulan perintah yang diberi nama, sehingga bisa dipakai berulang kali hanya dengan memanggil namanya. Fungsi bawaan yang sudah sering dipakai antara lain `print()`, `input()`, `len()`, `range()`, dan `int()`.",
+    "Fungsi dibuat dengan kata kunci `def`, diikuti nama fungsi, tanda kurung, dan titik dua; isinya ditulis menjorok (indentasi). Membuat fungsi berbeda dengan menjalankannya: fungsi baru berjalan saat dipanggil, dan harus dibuat sebelum dipanggil.",
+    "Parameter adalah data yang \"dititipkan\" ke dalam fungsi, ditulis di dalam tanda kurung saat membuat fungsi; argumen adalah nilai nyata yang dikirim saat memanggil fungsi. Urutan argumen sesuai urutan parameter.",
+    "Fungsi yang memakai `return` mengembalikan nilai, sehingga hasilnya bisa disimpan dalam variabel atau dipakai dalam perhitungan lain. Fungsi tanpa `return` mengembalikan `None`; `print()` hanya menampilkan, bukan mengembalikan.",
+    "Parameter boleh diberi nilai bawaan (default). Contoh: `def salam(nama, sapaan=\"Halo\"):` — memanggil `salam(\"Budi\")` menampilkan \"Halo Budi\".",
+    "Variabel di dalam fungsi bersifat lokal: hanya \"hidup\" di dalam fungsi itu. Memakainya di luar fungsi menimbulkan `NameError`; bila hasilnya dibutuhkan di luar, kirimkan keluar dengan `return`.",
+    "Fungsi dapat digabung dengan percabangan (`if`/`elif`/`else`), perulangan, dan list dalam satu program — misalnya fungsi yang menentukan lulus atau predikat nilai, dan fungsi yang menghitung rata-rata dari sebuah list."
+   ]
+  }
+ ]
+}
